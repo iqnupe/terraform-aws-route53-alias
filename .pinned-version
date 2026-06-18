@@ -1,0 +1,4 @@
+version: 0.13.0
+tag: 0.13.0
+source: cloudposse/terraform-aws-route53-alias
+registry: https://registry.terraform.io/modules/cloudposse/route53-alias/aws/0.13.0
